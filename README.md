@@ -14,15 +14,15 @@ OhMyGrid is a browser-only bento grid designer. You draw cells directly on a can
 
 ### Cell types
 
-| Type              | Description                                                     |
-| ----------------- | --------------------------------------------------------------- |
-| Text Block        | Heading, subheading, body copy with alignment and size controls |
-| Image             | Any URL or uploaded file, configurable object-fit and position  |
-| Stat Card         | Large metric value with label and directional trend indicator   |
-| Feature Card      | Emoji icon + title + description                                |
-| Tag Cloud         | Editable pill-tag list                                          |
-| Code Snippet      | Monospace code block with language label                        |
-| Banner / Logo     | CSS gradient background with optional brand logo overlay        |
+| Type          | Description                                                     |
+| ------------- | --------------------------------------------------------------- |
+| Text Block    | Heading, subheading, body copy with alignment and size controls |
+| Image         | Any URL or uploaded file, configurable object-fit and position  |
+| Stat Card     | Large metric value with label and directional trend indicator   |
+| Feature Card  | Emoji icon + title + description                                |
+| Tag Cloud     | Editable pill-tag list                                          |
+| Code Snippet  | Monospace code block with language label                        |
+| Banner / Logo | CSS gradient background with optional brand logo overlay        |
 
 ### Branding system
 
@@ -65,12 +65,12 @@ Open [http://localhost:5173](http://localhost:5173).
 
 ## Scripts
 
-| Script              | Description                     |
-| ------------------- | ------------------------------- |
-| `bun dev`           | Start the Vite dev server       |
-| `bun run build`     | Production build to `dist/`     |
-| `bun run lint`      | Run OxLint                      |
-| `bun run fmt`       | Run OxFMT                       |
+| Script          | Description                 |
+| --------------- | --------------------------- |
+| `bun dev`       | Start the Vite dev server   |
+| `bun run build` | Production build to `dist/` |
+| `bun run lint`  | Run OxLint                  |
+| `bun run fmt`   | Run OxFMT                   |
 
 ## License
 
