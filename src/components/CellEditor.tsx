@@ -134,9 +134,9 @@ export function CellEditor({ cell, cells, gridConfig, mode, brand, dispatch }: P
   };
 
   // Safe geometry update with overlap + bounds checking
-  function tryUpdateGeo(
+  const tryUpdateGeo = (
     partial: Partial<Pick<GridCell, "colStart" | "rowStart" | "colSpan" | "rowSpan">>,
-  ) {
+  ) => {
     const next = {
       colStart: partial.colStart ?? cell.colStart,
       rowStart: partial.rowStart ?? cell.rowStart,
@@ -153,7 +153,7 @@ export function CellEditor({ cell, cells, gridConfig, mode, brand, dispatch }: P
     }
     setGeoError(null);
     update(next);
-  }
+  };
 
   const { content } = cell;
 

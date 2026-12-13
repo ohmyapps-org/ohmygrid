@@ -54,6 +54,12 @@ function renderHtmlContent(content: CellContent): string {
     case "code":
       return `
     <pre style="margin:0;font-family:ui-monospace,Consolas,monospace;font-size:12px;overflow:auto;height:100%;color:rgba(255,255,255,0.85);line-height:1.6;"><code>${esc(content.code)}</code></pre>`;
+    case "banner":
+      return `
+    <div style="background:linear-gradient(${content.gradientAngle}deg, ${esc(content.gradientFrom)}, ${esc(content.gradientTo)}); text-align:${content.textAlign}; display:flex; flex-direction:column; gap:4px; height:100%; justify-content:center; padding:16px;">
+      ${content.title ? `<h2 style="margin:0; font-size:calc(var(--font-base-size) * 1.5); color:#fff; font-family:var(--font-family);">${esc(content.title)}</h2>` : ""}
+      ${content.subtitle ? `<p style="margin:0; font-size:var(--font-base-size); color:rgba(255,255,255,0.75); font-family:var(--font-family);">${esc(content.subtitle)}</p>` : ""}
+    </div>`;
   }
 }
 
@@ -91,6 +97,12 @@ function renderJsxContent(content: CellContent): string {
       </div>`;
     case "code":
       return `<pre style={{ margin: 0, fontFamily: "ui-monospace,Consolas,monospace", fontSize: 12, overflow: "auto", height: "100%", color: "rgba(255,255,255,0.85)", lineHeight: 1.6 }}><code>${escJsx(content.code)}</code></pre>`;
+    case "banner":
+      return `
+      <div style={{ background: "linear-gradient(${content.gradientAngle}deg, ${escJsx(content.gradientFrom)}, ${escJsx(content.gradientTo)})", textAlign: "${content.textAlign}", display: "flex", flexDirection: "column", gap: 4, height: "100%", justifyContent: "center", padding: 16 }}>
+        ${content.title ? `<h2 style={{ margin: 0, fontSize: "calc(var(--font-base-size) * 1.5)", color: "#fff", fontFamily: "var(--font-family)" }}>${escJsx(content.title)}</h2>` : ""}
+        ${content.subtitle ? `<p style={{ margin: 0, fontSize: "var(--font-base-size)", color: "rgba(255,255,255,0.75)", fontFamily: "var(--font-family)" }}>${escJsx(content.subtitle)}</p>` : ""}
+      </div>`;
   }
 }
 

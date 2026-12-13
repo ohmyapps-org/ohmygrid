@@ -23,7 +23,7 @@ export function TemplatesModal({ currentBrand, dispatch, onClose }: Props) {
     setSaved(loadSavedTemplates());
   }, []);
 
-  function loadTemplate(gridConfig: GridConfig, cells: GridCell[], brand: BrandTokens) {
+  function loadTemplate(gridConfig: GridConfig, cells: Omit<GridCell, "id">[], brand: BrandTokens) {
     let counter = Date.now();
     dispatch({
       type: "LOAD_STATE",
